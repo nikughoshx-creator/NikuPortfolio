@@ -1,0 +1,167 @@
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  padding-bottom: 4rem;
+}
+
+.tenor-background-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  opacity: 0.2; /* You can tweak this */
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  flex: 1;
+}
+
+.gallery-section {
+  width: 100%;
+  margin-top: 2rem;
+  padding: 2rem 0;
+  background: var(--bg-color);
+  position: relative;
+  z-index: 2;
+}
+
+.hero-text {
+  flex: 1;
+  padding-right: 40px;
+  color: #fff;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--text-color); /* Adaptive text */
+}
+
+.role-text {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--text-color);
+}
+
+.highlight {
+  color: var(--primary-color); /* Always highlight the same */
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.hero-buttons a {
+  text-decoration: none;         /* 🚫 Remove underline */
+  color: inherit;                /* 🎨 Use inherited color (e.g., white or themed) */
+  font-weight: bold;
+}
+
+.hero-buttons a:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+.cta-button {
+  background: #ff6f61;
+  padding: 14px 30px;
+  border-radius: 40px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.cta-button:hover {
+  background: #ff8561;
+}
+
+.cta-button.outline {
+  background: transparent;
+  border: 2px solid #ff6f61;
+  color: #ff6f61;
+}
+
+.cta-button.outline:hover {
+  background: #ff6f61;
+  color: white;
+}
+
+.hero-image {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  border: 6px solid white;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+.typewriter-pulse {
+  font-size: 1.4rem; /* 👁️ Bigger text */
+  font-weight: 400;  /* 🅱️ Bold */
+  font-family: 'Courier New', monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  border-right: 2px solid #ff5f5f; /* soft red glow for cursor */
+  animation:
+    typing 4s steps(60, end) forwards,
+    blink-caret 0.8s step-end infinite,
+    pulseGlow 3s ease-in-out infinite;
+
+  background: linear-gradient(90deg, #F6019D, #833AB4, #FCAF45);
+  background-size: 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow:
+    0 0 6px rgba(246, 1, 157, 0.6),
+    0 0 12px rgba(252, 175, 69, 0.5),
+    0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink-caret {
+  0%, 100% { border-color: transparent; }
+  50% { border-color: #ff5f5f; }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    text-shadow:
+      0 0 5px #F6019D,
+      0 0 10px #833AB4,
+      0 0 15px #FCAF45;
+  }
+  50% {
+    text-shadow:
+      0 0 10px #FCAF45,
+      0 0 20px #F6019D,
+      0 0 25px #833AB4;
+  }
+}

@@ -1,0 +1,52 @@
+.projects-section {
+  padding: 60px 20px;
+  background: var(--bg-color);
+  min-height: calc(100vh - 140px);
+}
+
+.projects-title {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #00eaff;
+  margin-bottom: 40px;
+}
+
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.project-card {
+  background-color: #111;
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow:
+    0 0 10px rgba(0, 234, 255, 0.4),
+    0 0 20px rgba(0, 234, 255, 0.2);
+  border: 2px solid rgba(0, 234, 255, 0.4);
+  color: #f1f1f1;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 0 15px rgba(0, 234, 255, 0.6),
+    0 0 30px rgba(0, 234, 255, 0.3);
+}
+
+.project-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: #00eaff;
+}
+
+.project-year {
+  font-size: 0.9rem;
+  color: #aaa;
+  display: block;
+  margin-bottom: 10px;
+}
